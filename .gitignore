@@ -1,0 +1,41 @@
+########################
+# Gradle
+########################
+.gradle/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+########################
+# Local configuration
+########################
+local.properties
+
+########################
+# Android Studio / IntelliJ
+########################
+.idea/
+*.iml
+*.ipr
+*.iws
+
+########################
+# Native builds
+########################
+.cxx/
+.externalNativeBuild/
+
+########################
+# Captures / profiling
+########################
+captures/
+
+########################
+# Logs
+########################
+*.log
+
+########################
+# OS-specific junk
+########################
+.DS_Store
+Thumbs.db
